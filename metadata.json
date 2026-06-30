@@ -1,0 +1,6 @@
+{
+  "name": "Swathi Electricals",
+  "description": "Premium E-commerce Android app for Swathi Electricals - Electrical Shop & Online Store",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
